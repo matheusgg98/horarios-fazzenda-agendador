@@ -22,7 +22,7 @@ jobs:
         run: >-
           curl --fail --silent --show-error --max-time 60
           -H "Authorization: Bearer ${CRON_SECRET}"
-          https://horarios-fazzenda.vercel.app/api/cron/reminders
+          https://app-controle-de-horas.vercel.app/api/cron/reminders
 
   manter-ativo:
     # Repositórios públicos sem nenhum commit em 60 dias têm o agendamento pausado.
